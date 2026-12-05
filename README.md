@@ -12,7 +12,7 @@ macOS/Linux:
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
-python -m pip install -r requirements.txt
+python -m pip install numpy==2.5.3 matplotlib==3.11.2
 ```
 
 Windows PowerShell:
@@ -20,7 +20,7 @@ Windows PowerShell:
 ```powershell
 py -3.13 -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
+python -m pip install numpy==2.5.3 matplotlib==3.11.2
 ```
 
 ## Run
